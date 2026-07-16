@@ -1,0 +1,27 @@
+name: Mirror clients.json to backup host
+
+on:
+  schedule:
+    - cron: '*/15 * * * *'
+  workflow_dispatch:
+
+jobs:
+  mirror:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Fetch latest clients.json from primary
+        run: curl -sf -o clients.json https://lmatechs.com/renew/clients.json
+
+      - name: Validate downloaded file is actually JSON
+        run: |
+          if ! jq empty clients.json; then
+            echo "Downloaded file isn't valid JSON — aborting so we don't overwrite the last-good backup with garbage."
+            exit 1
+          fi
+
+      - name: Upload to backup host via FTP
+        run: |
+          curl -sf \
+            -T clients.json \
+            --user "${{ secrets.FTP_USERNAME }}:${{ secrets.FTP_PASSWORD }}" \
+            "ftp://${{ secrets.FTP_HOST }}/lmi/mis/clients.json"
