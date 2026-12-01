@@ -1,0 +1,56 @@
+[
+    {
+        "id": 10,
+        "storename": "EAT & MEET @ BYPASS, KASUR",
+        "validtill": "2026-12-10",
+        "loginallowed": 1
+    },
+    {
+        "id": 20,
+        "storename": "MEHFIL RESTAURANT, ELLAHABAD",
+        "validtill": "2026-06-15",
+        "loginallowed": 0
+    },
+    {
+        "id": 30,
+        "storename": "BFG PIZZA, KASUR",
+        "validtill": "2026-12-08",
+        "loginallowed": 1
+    },
+    {
+        "id": 31,
+        "storename": "DENOS PIZZA, KASUR",
+        "validtill": "2026-12-08",
+        "loginallowed": 1
+    },
+    {
+        "id": 40,
+        "storename": "H CAFE, KASUR",
+        "validtill": "2026-05-28",
+        "loginallowed": 0
+    },
+    {
+        "id": 50,
+        "storename": "SBBQ MORI GATE, KASUR",
+        "validtill": "2026-12-24",
+        "loginallowed": 1
+    },
+    {
+        "id": 55,
+        "storename": "SBBQ FAMILY, KASUR",
+        "validtill": "2026-12-24",
+        "loginallowed": 1
+    },
+    {
+        "id": 75,
+        "storename": "SBBQ, KASUR",
+        "validtill": "2026-12-10",
+        "loginallowed": 1
+    },
+    {
+        "id": 101,
+        "storename": "AL-NOOR SHOPPING MALL, KASUR",
+        "validtill": "2026-12-31",
+        "loginallowed": 1
+    }
+]
