@@ -52,5 +52,11 @@
         "storename": "AL-NOOR SHOPPING MALL, KASUR",
         "validtill": "2027-12-31",
         "loginallowed": 1
+    },
+    {
+        "id": 77,
+        "storename": "HUZAIFA",
+        "validtill": "2027-12-31",
+        "loginallowed": 0
     }
 ]
